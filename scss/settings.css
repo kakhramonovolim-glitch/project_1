@@ -1,0 +1,31 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 17px;
+  background-color: black;
+}
+
+.wrapper {
+  overflow: hidden;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 0 50px;
+  color: white;
+}
+
+ul {
+  text-decoration: none;
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  list-style: none;
+}/*# sourceMappingURL=settings.css.map */

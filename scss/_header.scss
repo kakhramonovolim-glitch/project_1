@@ -1,0 +1,54 @@
+.header {
+    padding: 20px 160px;
+    .header_left {
+        text-align: center;
+        display: flex;
+        gap: 40px;
+        padding-top: 20px;
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        ul {
+            list-style: none;
+        }
+    }
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+.header_right_btn {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    .header_button {
+        padding: 7px 11px;
+        background-color: #24B47E;
+        text-decoration: none;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 12px;
+        line-height: 16px;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .header_button_lol {
+        text-decoration: none;
+        color: #ffff;
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0%;
+    }
+}

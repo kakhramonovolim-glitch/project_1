@@ -1,0 +1,75 @@
+.header {
+  padding: 20px 160px;
+}
+.header .header_left {
+  text-align: center;
+  display: flex;
+  gap: 40px;
+  padding-top: 20px;
+}
+.header .header_left a {
+  text-decoration: none;
+  color: white;
+}
+.header .header_left ul {
+  list-style: none;
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_right_btn {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.header_right_btn .header_button {
+  padding: 7px 11px;
+  background-color: #24B47E;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.header_right_btn .header_button_lol {
+  text-decoration: none;
+  color: white;
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+
+.hero {
+  margin-top: 50px;
+  border: 2px dashed white;
+  padding: 60px 115px;
+}
+.hero .hero_top {
+  display: flex;
+  justify-content: space-between;
+}
+.hero .hero_top .hero_left {
+  margin-top: 10px;
+}
+.hero .hero_top .hero_left .hero_span {
+  margin-top: 57px;
+  margin-bottom: 160px;
+}
+.hero .hero_top .hero_left .hero_button {
+  width: 133px;
+  height: 38px;
+  border: none;
+  border-radius: 5px;
+  background-color: #24B47E;
+  padding: 9px 17px;
+  color: #fff;
+}/*# sourceMappingURL=main.css.map */
